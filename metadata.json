@@ -1,0 +1,6 @@
+{
+  "name": "Campus Market",
+  "description": "A modern peer-to-peer student marketplace with smart AI-powered textbook matching, automatic listing generator, and student exchanges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
